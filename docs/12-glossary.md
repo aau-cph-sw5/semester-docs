@@ -9,6 +9,9 @@ material. It is an abbreviation list rather than a set of definitions, so it has
 been added below as its own section and the rest of this file stands. Entries
 marked *(unconfirmed)* are still our reading rather than Metro's definition.
 
+**Updated 17 December 2026.** Case A added crossover, emergency shaft, reversing
+station, incident, pendulum and SOTI from what Metro told the team during the semester.
+
 Add a term the moment you have to ask someone what it means. If you had to ask,
 the next person will too.
 
@@ -23,6 +26,9 @@ the next person will too.
 | **Nordhavn extension** | A planned network extension, referenced in the Destination ID case as arriving in 2030. Relevant because reference data must accommodate additions. |
 | **Concourse** | The station level above the platform, where passengers enter. Counted separately from the platform for patrol coverage, which is why they are separate entities in the model. |
 | **Platform** | The level where trains are boarded. |
+| **Crossover** | A track switch that lets a train move from one track to the other (*sporskifte*). Explained by Metro at the Case A sprint 3 review. |
+| **Emergency shaft** | An emergency shaft along the underground line. Named by Metro at the Case A sprint 3 review *(unconfirmed)*. |
+| **Reversing station** | A station where trains turn and change direction during alternative operation. Metro described this turnaround at the Case A sprint 3 review *(unconfirmed)*. |
 
 ## Roles
 
@@ -49,6 +55,8 @@ the next person will too.
 | **Manning** | | Whether a running train has a steward aboard. Metro confirmed in August that the contractual target is time-weighted: trains are manned at least 70 percent of their running time on a night shift, not 70 percent of trains at any instant. |
 | **Patrol** | | A steward's inspection round of a station level. The contractual requirement is at least once per rolling sixty minutes, with concourse and platform counted independently: any coverage of each within the window satisfies it. |
 | **Shift** | *Vagt* | A working period. The compliance requirements in Case B are assessed over a night shift. |
+| **Incident** | | A fault in the metro system, such as an electrical error or a door that does not work, that prevents normal operation. Used by Metro in its Case A answers *(unconfirmed)*. |
+| **Pendulum** | | Alternative operation where trains run back and forth on a limited stretch and stop at the stations in between. The train running it is the shuttle train, and a steward may have to stay on board. From Metro at the Case A sprint 3 review and the stewards in the Case A usability test. |
 
 ## Systems and technical terms
 
@@ -60,6 +68,7 @@ the next person will too.
 | **BLE beacon** | Bluetooth Low Energy transmitter installed at every station. Since the August revision of the Case B stories it corroborates rather than proves: a patrol or manning record is opened and closed by scanning a bar or QR code, and a beacon reading is context. |
 | **Bar or QR code scan** | The act that creates evidence in Case B. Start/Fortsæt plus a scan opens a record on a station level or in a train; Stop plus a scan closes it; on a train the code must be re-scanned at a fixed interval to confirm continued presence. |
 | **Databricks** | Metro's data platform, a lakehouse with medallion layering. On the critical path since August: the Case B compliance report must be exported to it. |
+| **SOTI** | The mobile device management system the PDAs are enrolled in, running on Metro's own server. SOTI is the company's name, not an abbreviation; the product is SOTI MobiControl. Confirmed by Metro (`MET-A-018`). |
 
 ## Terms specific to this semester
 
